@@ -5,6 +5,9 @@ import { BadgeCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "Cyber Security Student Reviews | SkyReviews",
   description: "Read verified student reviews and outcome ratings for the Sky States Cyber Security & Ethical Hacking program.",
+  alternates: {
+    canonical: "https://skyreviews.us/student-reviews/cyber-security",
+  },
 };
 
 export default function CyberSecurityReviewsPage() {

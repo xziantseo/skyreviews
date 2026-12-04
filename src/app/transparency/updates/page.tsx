@@ -5,6 +5,9 @@ import { ArrowLeft, Clock, RefreshCw, CheckCircle, Info } from "lucide-react";
 export const metadata: Metadata = {
   title: "Transparency Updates & Policy Log | SkyReviews",
   description: "Chronological log of curriculum updates, brand disclosures, placement data verification audits, and opt-out registry adjustments.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency/updates",
+  },
 };
 
 const LOG_ENTRIES = [

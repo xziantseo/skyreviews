@@ -1,3 +1,4 @@
+import { stripMarkdown } from "@/lib/utils";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
@@ -23,25 +24,6 @@ export const metadata: Metadata = {
   description:
     "Listen to the Sky States Podcast on SkyReviews for real student reviews, learning experiences, career stories, testimonials, and insights from Sky States learners and professionals.",
   alternates: { canonical: "https://skyreviews.us/podcasts" },
-  keywords: [
-    "SkyReviews Podcast",
-    "Sky States Podcasts",
-    "Sky Reviews Podcast",
-    "Sky States Student Podcast",
-    "Sky States Reviews Podcast",
-    "Sky States Career Podcast",
-    "Sky States Success Stories Podcast",
-    "Sky States Student Stories Podcast",
-    "Sky States Student Experience",
-    "Sky States Student Reviews",
-    "Sky States Testimonials",
-    "Sky States Success Stories",
-    "Sky States Career Stories",
-    "Sky States Reviews",
-    "Sky States Review",
-    "Sky Reviews",
-    "SkyReviews",
-  ],
 };
 
 // YouTube Icon helper
@@ -335,7 +317,7 @@ export default async function PublicPodcastsPage() {
                             </Link>
 
                             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-3">
-                              {podcast.description}
+                              {stripMarkdown(podcast.description)}
                             </p>
                           </div>
 

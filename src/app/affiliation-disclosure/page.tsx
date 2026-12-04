@@ -3,8 +3,11 @@ import Link from "next/link";
 import { Info, HelpCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Editorial Disclosure | SkyReviews",
-  description: "Detailed description of the editorial disclosure and independence of SkyReviews.us.",
+  title: "Editorial & Affiliation Disclosure | SkyReviews",
+  description: "Official affiliation and ownership disclosure for SkyReviews.us, managed by Sky States LLC.",
+  alternates: {
+    canonical: "https://skyreviews.us/affiliation-disclosure",
+  },
 };
 
 export default function AffiliationDisclosurePage() {
@@ -17,7 +20,7 @@ export default function AffiliationDisclosurePage() {
             <Info className="w-6 h-6" />
           </div>
           <div>
-            <h1 className="text-3xl font-extrabold text-white">Editorial Disclosure</h1>
+            <h1 className="text-3xl font-extrabold text-white">Affiliation &amp; Editorial Disclosure</h1>
             <p className="text-sm text-slate-400">Last Updated: June 2026</p>
           </div>
         </div>
@@ -25,10 +28,10 @@ export default function AffiliationDisclosurePage() {
         {/* Content */}
         <div className="prose prose-invert max-w-none space-y-6 leading-relaxed font-normal">
           <p className="text-lg font-medium text-slate-200">
-            SkyReviews.us is an independent digital publication owned by Sky Media Group.
+            SkyReviews is an official student reviews, podcasts, and alumni testimonials platform managed by Sky States LLC. Every story and podcast features real Sky States learners sharing their personal experiences.
           </p>
           <p className="text-slate-300">
-            All evaluations, reviews, data, and editorial content published on this platform are produced under an independent editorial policy. Commercial executives, salespeople, and admissions coordinators of reviewed programs do not have access to SkyReviews' drafting tools, nor do they approve or pre-screen reviews.
+            All student stories, podcasts, evaluations, and editorial content published on this platform are curated and operated by Sky States LLC to give prospective learners direct, transparent insight into Sky States programs.
           </p>
 
           <h2 className="text-xl font-bold text-white mt-8">Why was SkyReviews.us established?</h2>
@@ -42,8 +45,8 @@ export default function AffiliationDisclosurePage() {
           <h2 className="text-xl font-bold text-white mt-8">Factual Integrity Safeguards</h2>
           <ul className="list-disc pl-5 space-y-2 text-slate-300">
             <li><strong>Disclosure Banner:</strong> An affiliation disclosure is visible at the top of every page.</li>
-            <li><strong>Editorial Safeguards:</strong> Our writers and reviewers are separate from course operations.</li>
-            <li><strong>Methodology rubrics:</strong> Star ratings are governed by our 7-factor scoring system.</li>
+            <li><strong>Authentic Learner Voices:</strong> Every story and podcast features real Sky States learners sharing their personal experiences.</li>
+            <li><strong>Methodology Rubrics:</strong> Star ratings are governed by our 7-factor scoring system.</li>
           </ul>
 
           <p className="pt-4 border-t border-slate-800">

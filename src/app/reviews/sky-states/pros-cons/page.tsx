@@ -5,6 +5,9 @@ import { CheckCircle2, XCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Pros & Cons | Honest Bootcamp Review | SkyReviews",
   description: "Balanced editorial assessment of Sky States. Learn the key strengths and criticisms.",
+  alternates: {
+    canonical: "https://skyreviews.us/reviews/sky-states/pros-cons",
+  },
 };
 
 export default function ProsConsPage() {

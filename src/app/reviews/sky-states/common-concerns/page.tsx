@@ -5,6 +5,9 @@ import { HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Common Concerns & Criticisms | SkyReviews",
   description: "Direct published responses to recurring concerns about sales calls, pricing, and refund policies.",
+  alternates: {
+    canonical: "https://skyreviews.us/reviews/sky-states/common-concerns",
+  },
 };
 
 const concernsList = [

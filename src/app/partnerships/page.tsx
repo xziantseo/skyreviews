@@ -20,26 +20,6 @@ export const metadata: Metadata = {
   description:
     "Explore Sky States partnerships with technology companies, hiring organizations and industry partners supporting career opportunities, enterprise skills and job-ready talent.",
   alternates: { canonical: "https://skyreviews.us/partnerships" },
-  keywords: [
-    "Sky States Partnerships",
-    "Sky States Industry Partnerships",
-    "Sky States Strategic Partnerships",
-    "Sky States Hiring Partners",
-    "Sky States Partnership Program",
-    "Sky States Employer Partnerships",
-    "Sky States Industry Partners",
-    "Sky States Technology Partnerships",
-    "Sky States Hiring Network",
-    "Sky States Talent Network",
-    "Sky States Enterprise Partnerships",
-    "Microsoft Aligned Training",
-    "Sky States Career Partners",
-    "Sky States Placement Partners",
-    "Sky States Student Reviews",
-    "Sky States Success Stories",
-    "Sky States Reviews",
-    "Sky Reviews",
-  ],
 };
 
 export default function PartnershipsPage() {

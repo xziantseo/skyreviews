@@ -6,6 +6,9 @@ import { ShieldCheck, Info, FileText, BarChart3, CheckSquare, RefreshCw, AlertTr
 export const metadata: Metadata = {
   title: "Trust & Transparency Hub | SkyReviews",
   description: "Explore our framework of ownership disclosures, review methodologies, and student outcome standards.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency",
+  },
 };
 
 const transparencySections = [

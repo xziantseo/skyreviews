@@ -5,6 +5,9 @@ import { RefreshCw } from "lucide-react";
 export const metadata: Metadata = {
   title: "Non-Tech to Tech Career Transitions | SkyReviews",
   description: "Examine career switch pathways from operations, sales, and retail into cybersecurity, DevOps, and data science.",
+  alternates: {
+    canonical: "https://skyreviews.us/outcomes/career-transitions",
+  },
 };
 
 export default function CareerTransitionsPage() {

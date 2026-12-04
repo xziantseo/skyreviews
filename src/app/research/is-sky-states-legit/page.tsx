@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "Is Sky States Legit? A Detailed 2026 Investigation | SkyReviews",
   description:
     "An independent, fact-based investigation into whether Sky States is a legitimate training program or a scam. We address cold calling concerns, refund policy, SSN requests, screen sharing, and curriculum quality.",
+  alternates: {
+    canonical: "https://skyreviews.us/research/is-sky-states-legit",
+  },
 };
 
 const articleSchema = {
@@ -54,17 +57,6 @@ const articleSchema = {
     name: "Sky States",
     url: "https://skystates.us",
   },
-  keywords: [
-    "is Sky States legit",
-    "Sky States scam",
-    "Sky States review",
-    "Sky States data management program",
-    "Sky States $2999",
-    "Sky States cold calling",
-    "Sky States SSN",
-    "Sky States refund policy",
-    "SkyStates.us review",
-  ],
 };
 
 const faqSchema = {

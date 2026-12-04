@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   title: "Sky States Trust & Verification Hub | SkyReviews",
   description:
     "A fact-based verification of Sky States' legitimacy, including business registration, refund policy, SSN policy, screen sharing policy, and Microsoft DP-900 certification alignment.",
+  alternates: {
+    canonical: "https://skyreviews.us/verify",
+  },
 };
 
 const verifySchema = {

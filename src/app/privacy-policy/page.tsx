@@ -3,6 +3,9 @@ import Link from "next/link";
 export const metadata = {
   title: "Privacy Policy - SkyReviews",
   description: "How SkyReviews collects, uses, and protects personal data.",
+  alternates: {
+    canonical: "https://skyreviews.us/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

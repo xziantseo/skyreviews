@@ -2,6 +2,7 @@
 
 import React from 'react'
 import Image from 'next/image'
+import { getAlumniAltText } from '@/lib/alumni-images'
 
 interface VerticalImageCarouselProps {
   images: string[]
@@ -30,7 +31,7 @@ export default function VerticalImageCarousel({ images, className = "" }: Vertic
                   className="carousel-image rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-100"
                 >
                   <div className="relative w-full h-48">
-                    <Image src={src} alt={`Alumni ${index + 1}`} fill className="object-contain" />
+                    <Image src={src} alt={getAlumniAltText(src)} fill className="object-contain" />
                   </div>
                 </div>
               ))}
@@ -47,7 +48,7 @@ export default function VerticalImageCarousel({ images, className = "" }: Vertic
                   className="carousel-image rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-100"
                 >
                   <div className="relative w-full h-48">
-                    <Image src={src} alt={`Alumni ${index + 1}`} fill className="object-contain" />
+                    <Image src={src} alt={getAlumniAltText(src)} fill className="object-contain" />
                   </div>
                 </div>
               ))}

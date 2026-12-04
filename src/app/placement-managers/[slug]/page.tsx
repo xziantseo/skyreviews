@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import SchemaMarkup from "@/components/SchemaMarkup";
 import InteractivePortfolio from "./InteractivePortfolio";
 import { Metadata } from "next";
+import { truncateSeoText } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -28,9 +29,15 @@ export async function generateMetadata({
     };
   }
 
+  const rawTitle = `${manager.name} | ${manager.role} - SkyReviews`;
+  const rawDesc = manager.bio || `${manager.name} is a Placement Manager at Sky Reviews.`;
+
   return {
-    title: `${manager.name} | ${manager.role} - SkyReviews`,
-    description: manager.bio || `${manager.name} is a Placement Manager at Sky Reviews.`,
+    title: truncateSeoText(rawTitle, 60),
+    description: truncateSeoText(rawDesc, 155),
+    alternates: {
+      canonical: `https://skyreviews.us/placement-managers/${slug}`,
+    },
   };
 }
 

@@ -5,6 +5,9 @@ import { HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Refund & Cancellation FAQs | SkyReviews",
   description: "Find answers regarding tuition refunds, billing cancellations, and program withdrawals.",
+  alternates: {
+    canonical: "https://skyreviews.us/faq/refunds",
+  },
 };
 
 export default function RefundFAQsPage() {

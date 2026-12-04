@@ -5,6 +5,13 @@ import { Award } from "lucide-react";
 export const metadata: Metadata = {
   title: "Advisory Board members | External validators | SkyReviews",
   description: "Meet the academic and cybersecurity experts auditing our methodologies.",
+  robots: {
+    index: false,
+    follow: true,
+  },
+  alternates: {
+    canonical: "https://skyreviews.us/team/advisory-board",
+  },
 };
 
 export default function AdvisoryBoardPage() {

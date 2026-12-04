@@ -33,7 +33,7 @@ export default function SkyStatesReviewClient() {
                   <BadgeCheck className="w-3.5 h-3.5" /> Verified Entity
                 </span>
               </div>
-              <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Sky States</h1>
+              <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Sky States LLC Reviews: Programs, Pricing &amp; Student Outcomes</h1>
               <p className="text-slate-500 text-sm mt-1">Online technology training bootcamp and career development platform.</p>
               <div className="text-xs text-slate-400 mt-2 font-medium">
                 Last Updated: June 29, 2026 | Reviewed by: <Link href="/authors" className="underline hover:text-slate-600 transition-colors">Preeti S.</Link>
@@ -143,7 +143,10 @@ export default function SkyStatesReviewClient() {
             {tabs.map((tab) => (
               <button
                 key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
+                onClick={() => {
+                  setActiveTab(tab.id);
+                  document.getElementById(tab.id)?.scrollIntoView({ behavior: "smooth" });
+                }}
                 className={`px-4 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${
                   activeTab === tab.id
                     ? "bg-blue-600 text-white shadow-xs"
@@ -158,9 +161,9 @@ export default function SkyStatesReviewClient() {
       </div>
 
       {/* Tab Contents */}
-      <main className="container mx-auto max-w-6xl py-10 px-4">
+      <main className="container mx-auto max-w-6xl py-10 px-4 space-y-10">
         {/* OVERVIEW TAB */}
-        <div style={{ display: activeTab === "overview" ? "block" : "none" }}>
+        <div id="overview" className="scroll-mt-32">
           <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-8 shadow-xs">
             <div>
               <h2 className="text-xl font-bold text-slate-800 mb-3">About Sky States</h2>
@@ -189,7 +192,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* PROGRAMS TAB */}
-        <div style={{ display: activeTab === "programs" ? "block" : "none" }}>
+        <div id="programs" className="scroll-mt-32">
           <div className="space-y-6">
             {[
               {
@@ -234,7 +237,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* PRICING TAB */}
-        <div style={{ display: activeTab === "pricing" ? "block" : "none" }}>
+        <div id="pricing" className="scroll-mt-32">
           <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs">
             <h2 className="text-xl font-bold text-slate-800">Program Tuition Fees</h2>
             <div className="overflow-x-auto">
@@ -298,7 +301,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* REFUND POLICY TAB */}
-        <div style={{ display: activeTab === "refund" ? "block" : "none" }}>
+        <div id="refund" className="scroll-mt-32">
           <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs">
             <h2 className="text-xl font-bold text-slate-800">Refund Policy &amp; Terms</h2>
 
@@ -321,7 +324,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* OUTCOMES TAB */}
-        <div style={{ display: activeTab === "outcomes" ? "block" : "none" }}>
+        <div id="outcomes" className="scroll-mt-32">
           <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs">
             <h2 className="text-xl font-bold text-slate-800">Verified Outcomes Data</h2>
             <p className="text-sm text-slate-600">
@@ -356,7 +359,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* PROS & CONS TAB */}
-        <div style={{ display: activeTab === "proscons" ? "block" : "none" }}>
+        <div id="proscons" className="scroll-mt-32">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs">
               <h3 className="text-lg font-bold text-emerald-800 flex items-center gap-2 mb-4">
@@ -384,7 +387,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* COMMON CONCERNS TAB */}
-        <div style={{ display: activeTab === "concerns" ? "block" : "none" }}>
+        <div id="concerns" className="scroll-mt-32">
           <div className="space-y-6">
             {[
               {
@@ -419,7 +422,7 @@ export default function SkyStatesReviewClient() {
         </div>
 
         {/* FAQs TAB */}
-        <div style={{ display: activeTab === "faqs" ? "block" : "none" }}>
+        <div id="faqs" className="scroll-mt-32">
           <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs">
             <h2 className="text-xl font-bold text-slate-800 mb-4">Core Program FAQ</h2>
             <div className="space-y-4">

@@ -5,6 +5,9 @@ import { Folder } from "lucide-react";
 export const metadata: Metadata = {
   title: "Alumni Portfolios & Code Examples | SkyReviews",
   description: "Browse student capstone projects, automated build pipelines, and dataset visualizations.",
+  alternates: {
+    canonical: "https://skyreviews.us/outcomes/portfolios",
+  },
 };
 
 export default function PortfoliosPage() {

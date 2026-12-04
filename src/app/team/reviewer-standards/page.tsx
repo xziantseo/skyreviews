@@ -5,6 +5,13 @@ import { ShieldAlert } from "lucide-react";
 export const metadata: Metadata = {
   title: "Reviewer & Evaluation Standards | SkyReviews",
   description: "Learn about the standards and criteria used by our editors to evaluate ed-tech bootcamps.",
+  robots: {
+    index: false,
+    follow: true,
+  },
+  alternates: {
+    canonical: "https://skyreviews.us/team/reviewer-standards",
+  },
 };
 
 export default function ReviewerStandardsPage() {

@@ -6,6 +6,9 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "Ownership & Editorial Disclosure | SkyReviews",
   description: "Detailed ownership structure and editorial disclosure of SkyReviews.us.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency/ownership",
+  },
 };
 
 export default function OwnershipPage() {

@@ -5,6 +5,9 @@ import { HelpCircle, ExternalLink } from "lucide-react";
 export const metadata: Metadata = {
   title: "Complaint Resolution Process | SkyReviews",
   description: "Learn how student complaints regarding course enrollment are registered and reviewed.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency/complaints",
+  },
 };
 
 export default function ComplaintsPage() {

@@ -5,6 +5,9 @@ import { BadgeCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "Data Science Student Reviews | SkyReviews",
   description: "Read verified student reviews and outcome ratings for the Sky States Data Science & AI program.",
+  alternates: {
+    canonical: "https://skyreviews.us/student-reviews/data-science",
+  },
 };
 
 export default function DataScienceReviewsPage() {

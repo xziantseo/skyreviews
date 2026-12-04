@@ -5,6 +5,9 @@ import { ShieldAlert } from "lucide-react";
 export const metadata: Metadata = {
   title: "Data Standards Policy | SkyReviews",
   description: "Learn how we collect, store, and anonymize student review documents.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency/data-standards",
+  },
 };
 
 export default function DataStandardsPage() {

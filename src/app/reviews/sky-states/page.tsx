@@ -3,9 +3,12 @@ import Script from "next/script";
 import SkyStatesReviewClient from "./ReviewClient";
 
 export const metadata: Metadata = {
-  title: "Sky States Review 2026: Programs, Pricing & Student Outcomes | SkyReviews",
+  title: "Sky States Reviews (2026): Pricing, Programs & Outcomes",
   description:
-    "A comprehensive review of Sky States — covering programs, pricing ($2,999), refund policy, student outcomes, pros and cons, and common concerns. Updated June 2026.",
+    "Explore Sky States LLC tuition ($2,999), 7-day refund policy, student outcomes, pros and cons, and common questions in one place.",
+  alternates: {
+    canonical: "https://skyreviews.us/reviews/sky-states",
+  },
 };
 
 const aggregateRatingSchema = {

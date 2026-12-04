@@ -5,6 +5,9 @@ import { RefreshCw } from "lucide-react";
 export const metadata: Metadata = {
   title: "Career Transition Studies | Bootcamp vs Self-Taught | SkyReviews",
   description: "Examine success rates of career switchers in technology disciplines.",
+  alternates: {
+    canonical: "https://skyreviews.us/research/career-transitions",
+  },
 };
 
 export default function ResearchTransitionsPage() {

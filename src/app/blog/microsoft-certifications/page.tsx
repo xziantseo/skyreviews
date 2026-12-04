@@ -25,18 +25,9 @@ export const metadata: Metadata = {
   title: "How Microsoft Certifications Accelerate Career Growth | Sky States",
   description:
     "Discover how Microsoft certifications help professionals build successful careers in Cloud Computing, Artificial Intelligence, Cybersecurity, and DevOps. Learn with Sky States.",
-  keywords: [
-    "Microsoft Certifications",
-    "Azure Certification",
-    "Cloud Computing Careers",
-    "AI Certification",
-    "Cybersecurity Training",
-    "Azure Fundamentals",
-    "Microsoft Azure",
-    "Cloud Security",
-    "Career Growth in Technology",
-    "Sky States"
-  ],
+  alternates: {
+    canonical: "https://skyreviews.us/blog/microsoft-certifications",
+  },
 };
 
 export default function MicrosoftCertificationsBlog() {

@@ -6,6 +6,13 @@ import { BookOpen } from "lucide-react";
 export const metadata: Metadata = {
   title: "Author & Reviewer Directory | SkyReviews",
   description: "Browse profile articles, credentials, and review histories of our editorial staff.",
+  robots: {
+    index: false,
+    follow: true,
+  },
+  alternates: {
+    canonical: "https://skyreviews.us/authors",
+  },
 };
 
 const authorsSchema = {

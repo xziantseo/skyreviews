@@ -5,6 +5,9 @@ import { Info } from "lucide-react";
 export const metadata: Metadata = {
   title: "Affiliate & Advertising Disclosure | SkyReviews",
   description: "Revenue model disclosure and affiliate guidelines for SkyReviews.us.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency/affiliates",
+  },
 };
 
 export default function AffiliatesPage() {

@@ -5,6 +5,9 @@ import { TrendingUp } from "lucide-react";
 export const metadata: Metadata = {
   title: "Graduate Salary Growth Statistics | SkyReviews",
   description: "Explore before/after median compensation stats for bootcamp graduates.",
+  alternates: {
+    canonical: "https://skyreviews.us/outcomes/salary-data",
+  },
 };
 
 export default function SalaryDataPage() {

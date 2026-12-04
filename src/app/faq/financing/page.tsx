@@ -5,6 +5,9 @@ import { HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Financing & Payment FAQs | SkyReviews",
   description: "Find answers regarding tuition installment setups, EMIs, and billing terms.",
+  alternates: {
+    canonical: "https://skyreviews.us/faq/financing",
+  },
 };
 
 export default function FinancingFAQsPage() {

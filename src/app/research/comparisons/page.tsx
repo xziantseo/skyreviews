@@ -5,6 +5,9 @@ import { GitCompare } from "lucide-react";
 export const metadata: Metadata = {
   title: "Ed-Tech Comparison Reports | SkyReviews",
   description: "Read objective comparison logs comparing training cost and outcomes.",
+  alternates: {
+    canonical: "https://skyreviews.us/research/comparisons",
+  },
 };
 
 export default function ComparisonsPage() {

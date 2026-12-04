@@ -5,6 +5,9 @@ import { Book } from "lucide-react";
 export const metadata: Metadata = {
   title: "Upskilling & Ed-Tech Glossary | SkyReviews",
   description: "Learn definitions of standard terms used in data science, cloud DevOps, and cybersecurity certifications.",
+  alternates: {
+    canonical: "https://skyreviews.us/research/glossary",
+  },
 };
 
 const glossaryItems = [

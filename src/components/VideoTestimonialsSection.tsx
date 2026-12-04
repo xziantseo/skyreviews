@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { PlayCircle } from "lucide-react";
-import { slugify } from "@/lib/utils";
+import { slugify, stripMarkdown } from "@/lib/utils";
 
 export type TestimonialOrPodcastItem = {
   id: string;
@@ -246,7 +246,10 @@ export default function VideoTestimonialsSection({ items }: VideoTestimonialsSec
                       </h2>
 
                       <p className="text-slate-300 text-sm leading-relaxed mb-6 line-clamp-3 font-geist font-light">
-                        "{item.summary.length > 180 ? item.summary.substring(0, 180) + '...' : item.summary}"
+                        {(() => {
+                          const clean = stripMarkdown(item.summary);
+                          return `"${clean.length > 180 ? clean.substring(0, 180) + "..." : clean}"`;
+                        })()}
                       </p>
 
                       <div className="mt-auto pt-4 border-t border-white/5 flex items-center">

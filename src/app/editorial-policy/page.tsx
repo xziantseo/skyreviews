@@ -5,7 +5,10 @@ import AuthorByline from "@/components/AuthorByline";
 
 export const metadata: Metadata = {
   title: "Editorial Policy | SkyReviews",
-  description: "Learn how SkyReviews.us creates independent, unbiased content and enforces editorial standards.",
+  description: "Learn how SkyReviews.us, managed by Sky States LLC, curates and publishes authentic student reviews, podcasts, and alumni testimonials.",
+  alternates: {
+    canonical: "https://skyreviews.us/editorial-policy",
+  },
 };
 
 export default function EditorialPolicyPage() {
@@ -31,9 +34,9 @@ export default function EditorialPolicyPage() {
             The mission of SkyReviews.us is to provide students researching online tech education with accurate, balanced, and verifiable information so they can make confident enrollment decisions.
           </p>
 
-          <h2 className="text-xl font-bold text-white">Independence</h2>
+          <h2 className="text-xl font-bold text-white">Ownership &amp; Governance</h2>
           <p>
-            Our editorial team operates independently. We do not have reporting relationships with Sky States&apos; sales, admissions, marketing, or commercial teams. Editorial bonuses or salaries are not tied to enrollment numbers, course purchases, or conversion rates.
+            SkyReviews is an official student reviews, podcasts, and alumni testimonials platform managed by Sky States LLC. Every story and podcast features real Sky States learners sharing their personal experiences. While operated by Sky States LLC, we are committed to publishing authentic, unedited learner perspectives.
           </p>
 
           <h2 className="text-xl font-bold text-white">What We Review and How</h2>
@@ -53,9 +56,9 @@ export default function EditorialPolicyPage() {
             We do not suppress criticism. When concerns are raised by students or third-party platforms (like Google Reviews, Trustpilot, or forums), we investigate and include these findings in our company profiles. We afford the company 10 business days to provide an official response before publishing.
           </p>
 
-          <h2 className="text-xl font-bold text-white">Commercial Relationships</h2>
+          <h2 className="text-xl font-bold text-white">Affiliation &amp; Transparency</h2>
           <p>
-            SkyReviews.us does not receive affiliate fees from Sky States. Any sponsorships or display advertising (if introduced in the future) will be explicitly labeled as such.
+            SkyReviews.us is owned and operated by Sky States LLC. We do not receive third-party affiliate fees, and any sponsorships or display advertising (if introduced in the future) will be explicitly labeled as such.
           </p>
 
           <h2 className="text-xl font-bold text-white">Our Review Process Step-by-Step</h2>

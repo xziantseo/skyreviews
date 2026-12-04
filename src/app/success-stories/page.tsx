@@ -23,6 +23,9 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Student Success Stories & Career Transitions | SkyReviews",
   description: "Read verified, in-depth success stories of students transitioning from non-technical backgrounds to high-paying tech careers in Data Science, Cyber Security, and DevOps.",
+  alternates: {
+    canonical: "https://skyreviews.us/success-stories",
+  },
 };
 
 export default async function SuccessStoriesHub() {

@@ -6,6 +6,9 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "Review Methodology | SkyReviews",
   description: "Learn about our 7-factor framework for scoring ed-tech programs objectively.",
+  alternates: {
+    canonical: "https://skyreviews.us/transparency/methodology",
+  },
 };
 
 const factors = [

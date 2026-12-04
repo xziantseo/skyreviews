@@ -9,26 +9,6 @@ export const metadata: Metadata = {
   description:
     "Learn about Sky States, its technology training and career development programs, mentorship, student outcomes, alumni stories, and the mission behind SkyReviews.",
   alternates: { canonical: "https://skyreviews.us/about" },
-  keywords: [
-    "About Sky States",
-    "Sky States About Us",
-    "About SkyReviews",
-    "Sky States",
-    "SkyStates",
-    "Sky States Programs",
-    "Sky States Career Programs",
-    "Sky States Technology Training",
-    "Sky States Career Development",
-    "Sky States Student Reviews",
-    "Sky States Success Stories",
-    "Sky States Alumni Stories",
-    "Sky States Reviews",
-    "Sky States Review",
-    "Sky Reviews",
-    "SkyReviews",
-    "Sky States Outcomes",
-    "Sky States Career Outcomes",
-  ],
 };
 
 const values = [

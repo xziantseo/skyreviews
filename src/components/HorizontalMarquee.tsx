@@ -2,6 +2,7 @@
 
 import React from 'react'
 import Image from 'next/image'
+import { getAlumniAltText } from '@/lib/alumni-images'
 
 interface HorizontalMarqueeProps {
   images: string[]
@@ -20,7 +21,7 @@ export default function HorizontalMarquee({ images, className = "" }: Horizontal
             className="flex-shrink-0 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-100"
           >
             <div className="relative w-32 h-24">
-              <Image src={src} alt={`Alumni ${index + 1}`} fill className="object-contain" />
+              <Image src={src} alt={getAlumniAltText(src)} fill className="object-contain" />
             </div>
           </div>
         ))}

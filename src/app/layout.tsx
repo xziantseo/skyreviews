@@ -57,11 +57,11 @@ export default function RootLayout({
                   "@type": "ImageObject",
                   "url": "https://skyreviews.us/logo.png"
                 },
-                "description": "SkyReviews is an independent editorial platform publishing verified student outcomes and career analysis of tech training programs.",
+                "description": "SkyReviews is an official student reviews, podcasts, and alumni testimonials platform managed by Sky States LLC. Every story and podcast features real Sky States learners sharing their personal experiences.",
                 "contactPoint": {
                   "@type": "ContactPoint",
-                  "email": "editorial@skyreviews.us",
-                  "contactType": "Editorial"
+                  "email": "support@skyreviews.us",
+                  "contactType": "Customer Support"
                 },
                 "sameAs": [
                   "https://www.linkedin.com/company/skyreviews"

@@ -29,7 +29,7 @@ import { Button } from "@/components/ui/button";
 import { PodcastRichData } from "@/data/podcasts-rich-data";
 
 // --- HERO SECTION ---
-export function PodcastHero({ data }: { data: PodcastRichData }) {
+export function PodcastHero({ data, title }: { data: PodcastRichData; title?: string }) {
   return (
     <section className="relative overflow-hidden bg-slate-950 text-white rounded-[2.5rem] p-8 md:p-12 lg:p-16 mb-12 shadow-2xl border border-slate-800">
       <div className="absolute inset-0 bg-gradient-to-tr from-purple-900/30 via-indigo-900/20 to-slate-950" />
@@ -48,7 +48,7 @@ export function PodcastHero({ data }: { data: PodcastRichData }) {
         </div>
 
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-          How {data.studentName} Transitioned to {data.currentRole}
+          {title || `How ${data.studentName} Transitioned to ${data.currentRole}`}
         </h1>
 
         <p className="text-slate-350 text-base md:text-lg leading-relaxed max-w-3xl">

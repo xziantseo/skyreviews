@@ -5,6 +5,9 @@ import { UserCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Instructor Bios & Credentials | SkyReviews",
   description: "Read profiles and background summaries of Sky States trainers.",
+  alternates: {
+    canonical: "https://skyreviews.us/reviews/sky-states/instructors",
+  },
 };
 
 const instructorsList = [

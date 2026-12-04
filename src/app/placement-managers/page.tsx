@@ -9,25 +9,6 @@ export const metadata: Metadata = {
   description:
     "Meet Sky States placement managers and hiring mentors who support career guidance, job readiness, interview preparation, and placement opportunities across technology careers.",
   alternates: { canonical: "https://skyreviews.us/placement-managers" },
-  keywords: [
-    "Sky States Placement Managers",
-    "Sky States Placement Manager",
-    "Sky States Placement Support",
-    "Sky States Hiring Mentors",
-    "Sky States Career Mentors",
-    "Sky States Career Guidance",
-    "Sky States Job Placement",
-    "Sky States Job Support",
-    "Sky States Career Support",
-    "Sky States Hiring Team",
-    "Sky States Placement Team",
-    "Sky States Career Consultants",
-    "Sky States Job Readiness",
-    "Sky States Interview Preparation",
-    "Sky States Student Reviews",
-    "Sky States Reviews",
-    "Sky Reviews",
-  ],
 };
 
 const VerifiedIcon = () => (
