@@ -5,30 +5,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "About Sky States | Training, Careers & Student Success | SkyReviews",
+  title: "About Skystates LLC | Mission, Training & SkyReviews Hub",
   description:
-    "Learn about Sky States, its technology training and career development programs, mentorship, student outcomes, alumni stories, and the mission behind SkyReviews.",
+    "Learn about Skystates LLC (founded 2019), live 8-10 student cohorts, Everett WA headquarters, and how SkyReviews publishes verified Skystates reviews.",
   alternates: { canonical: "https://skyreviews.us/about" },
-  keywords: [
-    "About Sky States",
-    "Sky States About Us",
-    "About SkyReviews",
-    "Sky States",
-    "SkyStates",
-    "Sky States Programs",
-    "Sky States Career Programs",
-    "Sky States Technology Training",
-    "Sky States Career Development",
-    "Sky States Student Reviews",
-    "Sky States Success Stories",
-    "Sky States Alumni Stories",
-    "Sky States Reviews",
-    "Sky States Review",
-    "Sky Reviews",
-    "SkyReviews",
-    "Sky States Outcomes",
-    "Sky States Career Outcomes",
-  ],
 };
 
 const values = [
@@ -78,46 +58,53 @@ export default function AboutPage() {
             About Sky States
           </Badge>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.1]">
-            About Sky States:{" "}
+            About Skystates LLC:{" "}
             <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-indigo-400 bg-clip-text text-transparent">
-              Building Careers, Not Just Courses
+              Building Tech Careers Since 2019
             </span>
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Learn about Sky States technology training and career development programs, mentorship, student outcomes, alumni stories, and the mission behind SkyReviews.
+            SkyReviews.us is the official student reviews, podcasts, and alumni outcomes hub managed by Skystates LLC (headquartered at 1316 Wall St, Suite 2C, Everett, WA 98201, with in-person Seattle-area labs and live global cohorts).
           </p>
         </div>
       </section>
 
       <section className="py-16 md:py-24 container mx-auto px-4 max-w-6xl">
         <div className="container mx-auto max-w-6xl">
-          <div className="mb-10 grid gap-6 md:grid-cols-3">
+          <div className="mb-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <Card className="border border-white/10 bg-slate-900/40 backdrop-blur-md rounded-3xl overflow-hidden">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-blue-400">10k+</CardTitle>
+                <CardTitle className="text-3xl font-bold text-blue-400">5,000+</CardTitle>
               </CardHeader>
-              <CardContent className="text-sm text-slate-300">Learners supported across training and career programs.</CardContent>
+              <CardContent className="text-sm text-slate-300">Careers accelerated across Data, AI, Cloud, and Security.</CardContent>
             </Card>
 
             <Card className="border border-white/10 bg-slate-900/40 backdrop-blur-md rounded-3xl overflow-hidden">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-blue-400">120+</CardTitle>
+                <CardTitle className="text-3xl font-bold text-blue-400">140%</CardTitle>
               </CardHeader>
-              <CardContent className="text-sm text-slate-300">Hiring partners and community collaborators in the ecosystem.</CardContent>
+              <CardContent className="text-sm text-slate-300">Average salary lift reported by transitioning graduates.</CardContent>
             </Card>
 
             <Card className="border border-white/10 bg-slate-900/40 backdrop-blur-md rounded-3xl overflow-hidden">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-blue-400">1 Mission</CardTitle>
+                <CardTitle className="text-3xl font-bold text-blue-400">96%</CardTitle>
               </CardHeader>
-              <CardContent className="text-sm text-slate-300">Create life-changing opportunities through technology careers.</CardContent>
+              <CardContent className="text-sm text-slate-300">Placement rate with 1-on-1 career mentorship.</CardContent>
+            </Card>
+
+            <Card className="border border-white/10 bg-slate-900/40 backdrop-blur-md rounded-3xl overflow-hidden">
+              <CardHeader>
+                <CardTitle className="text-3xl font-bold text-blue-400">250+</CardTitle>
+              </CardHeader>
+              <CardContent className="text-sm text-slate-300">Hiring partners and industry collaborators.</CardContent>
             </Card>
           </div>
 
           <div className="grid items-start gap-8 lg:grid-cols-2">
             <Card className="h-full border border-white/10 bg-slate-900/40 backdrop-blur-md rounded-3xl overflow-hidden">
               <CardHeader>
-                <CardTitle className="text-2xl text-white">What We Believe</CardTitle>
+                <h2 className="text-2xl font-bold text-white">Our Core Philosophy &amp; Training Standards</h2>
               </CardHeader>
               <CardContent className="space-y-4">
                 {values.map((value) => (
@@ -131,7 +118,7 @@ export default function AboutPage() {
 
             <Card className="h-full border border-white/10 bg-slate-900/40 backdrop-blur-md rounded-3xl overflow-hidden">
               <CardHeader>
-                <CardTitle className="text-2xl text-white">How SkyStates Supports Growth</CardTitle>
+                <h2 className="text-2xl font-bold text-white">How Skystates LLC Supports Your Career Transition</h2>
               </CardHeader>
               <CardContent>
                 <ol className="space-y-3">
@@ -147,6 +134,27 @@ export default function AboutPage() {
               </CardContent>
             </Card>
           </div>
+
+          {/* Section 3: What Skystates LLC Is — And Is Not */}
+          <div className="mt-12 bg-slate-900/40 border border-white/10 backdrop-blur-md rounded-3xl p-8 md:p-10 space-y-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-white text-center">
+              What Skystates LLC Is — And Is Not
+            </h2>
+            <div className="grid gap-6 md:grid-cols-2">
+              <div className="rounded-2xl border border-emerald-500/20 bg-emerald-950/20 p-6 space-y-3">
+                <h3 className="text-lg font-bold text-emerald-400">What We Are</h3>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  Live instructor-led cohorts (8-10 candidates per batch), lifetime recorded lecture &amp; doubt-session access, US-registered (we explicitly do NOT collect SSNs), and direct team support ((888) 810-2434 / support@skystates.us).
+                </p>
+              </div>
+              <div className="rounded-2xl border border-rose-500/20 bg-rose-950/20 p-6 space-y-3">
+                <h3 className="text-lg font-bold text-rose-400">What We Are Not</h3>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  Not a pre-recorded video library, not a certification mill, and not a get-rich-quick scheme.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -158,16 +166,19 @@ export default function AboutPage() {
         </div>
 
         <div className="container relative z-10 mx-auto max-w-4xl text-center space-y-6">
-          <h2 className="text-3xl md:text-4xl font-bold leading-tight">Meet the Voices Behind the Outcomes</h2>
+          <h2 className="text-3xl md:text-4xl font-bold leading-tight">Explore Verified Skystates Reviews &amp; Alumni Stories</h2>
           <p className="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Explore stories from alumni who turned learning into momentum and momentum into meaningful careers.
+            Read Sky state reviews and watch graduate podcasts to see how learners transition into Data, AI, Cloud, and Security roles.
           </p>
-          <div className="pt-2 flex flex-col justify-center gap-4 sm:flex-row">
+          <div className="pt-2 flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" className="bg-white text-blue-700 hover:bg-blue-50 font-semibold px-8 py-4 rounded-xl shadow-md">
-              <Link href="/#featured-stories">Explore Alumni Stories</Link>
+              <Link href="/success-stories">Explore Success Stories</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-700 font-semibold px-8 py-4 rounded-xl">
-              <Link href="/submit">Share Your Journey</Link>
+              <Link href="/podcasts">Watch Podcasts</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-700 font-semibold px-8 py-4 rounded-xl">
+              <Link href="/reviews/sky-states">Read Skystates Reviews</Link>
             </Button>
           </div>
         </div>

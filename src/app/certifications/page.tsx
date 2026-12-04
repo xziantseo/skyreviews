@@ -9,30 +9,10 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Sky States Certifications | Microsoft Certified Graduates & Guides | SkyReviews",
+  title: "Skystates LLC Certifications | Microsoft & AI Credentials",
   description:
-    "Explore Sky States certifications, Microsoft Azure credentials, DP-900 and AZ-900 preparation, certified graduate stories, and practical certification guides on SkyReviews.",
+    "Explore Skystates LLC certifications: Microsoft AZ-900, DP-900, and SC-900 exam vouchers, AWS & Security+ alignment, and verified Skystates reviews.",
   alternates: { canonical: "https://skyreviews.us/certifications" },
-  keywords: [
-    "Sky States Certifications",
-    "Sky States Certification",
-    "Sky States Microsoft Certifications",
-    "Sky States Certified Graduates",
-    "Microsoft Certifications",
-    "Microsoft Azure Certifications",
-    "DP-900 Certification",
-    "AZ-900 Certification",
-    "Azure Data Fundamentals",
-    "Microsoft Azure Fundamentals",
-    "Sky States Certification Guide",
-    "Sky States Certification Preparation",
-    "Sky States Student Reviews",
-    "Sky States Success Stories",
-    "Sky States Reviews",
-    "Sky States Review",
-    "Sky Reviews",
-    "SkyReviews",
-  ],
 };
 
 const CERTIFICATIONS_GUIDE = [
@@ -68,6 +48,36 @@ const CERTIFICATIONS_GUIDE = [
     resources: [
       { label: "Microsoft Learn AZ-900 Paths", url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" },
       { label: "Free Practice Exam (AZ-900 Assessment)", url: "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-900/practice/assessment" },
+    ],
+  },
+  {
+    code: "SC-900",
+    name: "Microsoft Security, Compliance, and Identity Fundamentals",
+    description: "Included in Cyber Security & Ethical Hacking. Covers Zero Trust, Microsoft Entra ID, Defender, Sentinel, and compliance solutions.",
+    color: "border-cyan-900/40 hover:border-cyan-700/60 bg-cyan-950/20 text-slate-200",
+    badgeColor: "bg-cyan-600 text-white",
+    requirements: [
+      "Describe the concepts of security, compliance, and identity (Zero Trust, shared responsibility).",
+      "Describe the capabilities of Microsoft Entra ID, Defender, and Microsoft Sentinel.",
+      "Describe compliance management capabilities in Microsoft Purview.",
+    ],
+    resources: [
+      { label: "Microsoft Learn SC-900 Paths", url: "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" },
+    ],
+  },
+  {
+    code: "AI & Institutional",
+    name: "Skystates LLC Institutional & AI Framework Credentials",
+    description: "Graduates earn a Skystates LLC Certificate of Completion with a LinkedIn-verifiable digital badge. Specialized AI tracks align with MITRE ATT&CK, MITRE ATLAS, OWASP LLM Top 10, and NIST AI RMF.",
+    color: "border-emerald-900/40 hover:border-emerald-700/60 bg-emerald-950/20 text-slate-200",
+    badgeColor: "bg-emerald-600 text-white",
+    requirements: [
+      "Complete live instructor-led cohort labs and production capstone project.",
+      "Align AI security workflows with MITRE ATT&CK, MITRE ATLAS, OWASP LLM Top 10, and NIST AI RMF.",
+      "Verify credential authenticity via Skystates LLC digital badge registry.",
+    ],
+    resources: [
+      { label: "Explore Learning Roadmaps", url: "/roadmaps" },
     ],
   },
 ];
@@ -151,13 +161,13 @@ export default async function CertificationsPage() {
             Verified Certifications
           </div>
           <h1 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-4">
-            Sky States Certifications:{" "}
+            Skystates LLC Certifications:{" "}
             <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
-              Microsoft Credentials &amp; Graduate Success
+              Microsoft Credentials &amp; Industry Alignment
             </span>
           </h1>
           <p className="text-xl text-slate-350 max-w-2xl mx-auto">
-            Explore Microsoft Azure credentials, DP-900 and AZ-900 preparation, certified graduate stories, and practical certification guides.
+            Skystates LLC integrates official Microsoft License Services exam vouchers, cloud sandbox labs, and industry security frameworks into its training tracks.
           </p>
         </div>
 
@@ -252,11 +262,11 @@ export default async function CertificationsPage() {
           </section>
         ) : (
           <section className="mb-20">
-            <div className="bg-slate-900/40 border border-white/10 rounded-2xl p-12 text-center">
-              <Award className="w-12 h-12 text-slate-400 mx-auto mb-4" />
-              <h2 className="text-xl font-bold text-white mb-2">Gallery Coming Soon</h2>
-              <p className="text-slate-400 text-sm max-w-sm mx-auto">
-                Verified student certificates will appear here as they are submitted and approved.
+            <div className="bg-slate-900/40 border border-white/10 rounded-2xl p-8 md:p-12 text-center space-y-4">
+              <Award className="w-12 h-12 text-blue-400 mx-auto" />
+              <h2 className="text-2xl font-bold text-white">Verified Certification Outcomes &amp; Exam Vouchers</h2>
+              <p className="text-slate-300 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+                Eligible Skystates LLC students receive official Microsoft exam vouchers included in program tuition, backed by sandboxed Azure lab tenants (skystates-lab.org). Skystates reports a 94% pass rate on Microsoft SC-900 and 96% success rate on AWS Certified Solutions Architect prep.
               </p>
             </div>
           </section>
@@ -339,6 +349,17 @@ export default async function CertificationsPage() {
                   </div>
                 ))}
               </div>
+              <p className="mt-8 pt-6 border-t border-white/10 text-sm text-indigo-200">
+                Compare track-by-track exam coverage in our{" "}
+                <Link href="/roadmaps" className="text-white underline font-semibold hover:text-indigo-200">
+                  Learning Roadmaps
+                </Link>{" "}
+                or read{" "}
+                <Link href="/reviews/sky-states" className="text-white underline font-semibold hover:text-indigo-200">
+                  Sky states reviews
+                </Link>{" "}
+                from certified graduates.
+              </p>
             </div>
           </div>
         </section>

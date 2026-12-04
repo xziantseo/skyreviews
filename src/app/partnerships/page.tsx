@@ -16,30 +16,10 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Sky States Partnerships | Industry, Hiring & Technology Partners | SkyReviews",
+  title: "Skystates LLC Partnerships | Microsoft, Staffing & Delivery",
   description:
-    "Explore Sky States partnerships with technology companies, hiring organizations and industry partners supporting career opportunities, enterprise skills and job-ready talent.",
+    "Explore Skystates LLC partnerships: Microsoft License Services, DC Technology (staffing), Scube Technology (projects), Shefsolutions LLC, and 250+ employers.",
   alternates: { canonical: "https://skyreviews.us/partnerships" },
-  keywords: [
-    "Sky States Partnerships",
-    "Sky States Industry Partnerships",
-    "Sky States Strategic Partnerships",
-    "Sky States Hiring Partners",
-    "Sky States Partnership Program",
-    "Sky States Employer Partnerships",
-    "Sky States Industry Partners",
-    "Sky States Technology Partnerships",
-    "Sky States Hiring Network",
-    "Sky States Talent Network",
-    "Sky States Enterprise Partnerships",
-    "Microsoft Aligned Training",
-    "Sky States Career Partners",
-    "Sky States Placement Partners",
-    "Sky States Student Reviews",
-    "Sky States Success Stories",
-    "Sky States Reviews",
-    "Sky Reviews",
-  ],
 };
 
 export default function PartnershipsPage() {
@@ -60,13 +40,13 @@ export default function PartnershipsPage() {
             Collaborations & Alignment
           </Badge>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.1]">
-            Sky States Partnerships:{" "}
+            Skystates LLC Partnerships:{" "}
             <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-indigo-400 bg-clip-text text-transparent">
-              Industry, Hiring &amp; Technology Partners
+              Microsoft Licensing &amp; Channel Network
             </span>
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Explore partnerships with technology companies, hiring organizations and industry partners supporting career opportunities, enterprise skills and job-ready talent.
+            Skystates LLC connects classroom training to real employment through official Microsoft License Services and dedicated staffing, project, and delivery partners.
           </p>
         </div>
       </section>
@@ -81,10 +61,10 @@ export default function PartnershipsPage() {
                 Curriculum Integration
               </Badge>
               <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
-                Microsoft-Aligned Training Pathway
+                Microsoft License Services &amp; Cloud Sandbox Partnership
               </h2>
               <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                Our curriculum is built around Microsoft&apos;s certification framework, preparing students for official credentials including the <strong>DP-900 (Microsoft Azure Data Fundamentals)</strong>. By integrating standard-aligned tools, we help students build enterprise competence.
+                Skystates LLC provisions official Microsoft sandboxed lab tenants (skystates-lab.org) and authorized exam vouchers for <strong>AZ-900, DP-900, and SC-900</strong>—delivering a 94% exam pass rate and 100% verifiable credentials across 250+ hiring partners.
               </p>
               <div className="space-y-4">
                 <div className="flex gap-3">
@@ -148,8 +128,43 @@ export default function PartnershipsPage() {
               Featured Partnerships Publication
             </h2>
             <p className="text-slate-600 dark:text-slate-400 text-sm">
-              Read our latest professional editorial on the value of verified vendor credentials in the enterprise sector.
+              Read our latest professional editorial on the value of verified vendor credentials in the enterprise sector. Explore{" "}
+              <a href="https://skystates.us/microsoft-partnership" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 underline font-medium">
+                Microsoft Partnership
+              </a>{" "}
+              and{" "}
+              <a href="https://skystates.us/channel-partners" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 underline font-medium">
+                Channel Partners
+              </a>{" "}
+              on skystates.us.
             </p>
+          </div>
+
+          {/* Section 3: Channel Partners Network */}
+          <div className="space-y-8 pb-8">
+            <h2 className="text-3xl font-bold text-slate-900 dark:text-white text-center">
+              The Channel Partner Network Behind Skystates LLC
+            </h2>
+            <div className="grid md:grid-cols-3 gap-6">
+              <Card className="border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-2xl p-6 space-y-3">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">DC Technology — Staffing Partner</h3>
+                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Connects Skystates LLC graduates directly with technical recruiters and active hiring pipelines.
+                </p>
+              </Card>
+              <Card className="border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-2xl p-6 space-y-3">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Scube Technology — Project Partner</h3>
+                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Supplies industry-grade, real-world project scenarios so students graduate with production-level portfolios.
+                </p>
+              </Card>
+              <Card className="border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-2xl p-6 space-y-3">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Shefsolutions LLC — Delivery Partner</h3>
+                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Manages cohort operations, live session scheduling, and seamless program delivery.
+                </p>
+              </Card>
+            </div>
           </div>
 
           <Card className="border-none shadow-lg bg-white dark:bg-slate-900 rounded-3xl overflow-hidden hover:shadow-xl transition-shadow duration-300">
@@ -201,10 +216,10 @@ export default function PartnershipsPage() {
 
         <div className="container mx-auto max-w-4xl relative z-10 space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold leading-tight">
-            Partner With Sky States
+            Partner With Skystates LLC
           </h2>
           <p className="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Are you looking to hire certified cloud, AI, or cybersecurity talent? Or want to discuss community integration opportunities? Get in touch with our partnerships office.
+            Interested in hiring certified AI, Cloud, or Cybersecurity graduates—or collaborating on staffing, project delivery, or enterprise upskilling? Contact info@skystates.us, support@skystates.us, or call (888) 810-2434.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row justify-center gap-4">
             <Button asChild size="lg" className="bg-white text-blue-700 hover:bg-blue-50 font-semibold px-8 py-4 rounded-xl shadow-md">

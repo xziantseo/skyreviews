@@ -3,30 +3,10 @@ import Link from "next/link";
 import { ArrowLeft, Book, Info } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Sky States Technical Glossary | Cloud, DevOps & Cybersecurity Terms | SkyReviews",
+  title: "Skystates LLC Technical Glossary | AI, Cloud & Security",
   description:
-    "Explore the Sky States technical glossary for clear definitions of Cloud, DevOps, Cybersecurity and Azure terms, including CI/CD, SIEM, DP-900 and Infrastructure as Code.",
+    "Skystates LLC technical glossary covering AI Agents, RAG, LLMs, Model Routing, CI/CD, SIEM, OWASP LLM Top 10, MITRE ATLAS, and Microsoft Azure exams.",
   alternates: { canonical: "https://skyreviews.us/glossary" },
-  keywords: [
-    "Sky States Technical Glossary",
-    "Sky States Glossary",
-    "Cloud Computing Glossary",
-    "DevOps Glossary",
-    "Cybersecurity Glossary",
-    "Cloud Terms",
-    "DevOps Terms",
-    "Cybersecurity Terms",
-    "Azure Terms",
-    "Microsoft Azure Glossary",
-    "CI/CD Definition",
-    "SIEM Definition",
-    "Infrastructure as Code",
-    "Sky Reviews",
-    "SkyReviews",
-    "Sky States Reviews",
-    "Sky States Student Reviews",
-    "Sky States Success Stories",
-  ],
 };
 
 const GLOSSARY_TERMS = [
@@ -59,6 +39,46 @@ const GLOSSARY_TERMS = [
     term: "SOC (Security Operations Center)",
     definition: "A centralized function within an organization employing people, processes, and technologies to continuously monitor and improve cybersecurity posture while preventing, detecting, and responding to incidents.",
     category: "Cybersecurity"
+  },
+  {
+    term: "Agentic AI & ReAct",
+    definition: "Autonomous AI workflows where models reason step-by-step, call external tools/APIs, and execute multi-step tasks using LangGraph, CrewAI, and AutoGen.",
+    category: "AI & LLMs"
+  },
+  {
+    term: "RAG (Retrieval-Augmented Generation)",
+    definition: "Architecture that retrieves relevant data from documents via embeddings and vector databases to ground LLM responses in verified context.",
+    category: "AI & LLMs"
+  },
+  {
+    term: "Model Routing",
+    definition: "Dynamically selecting between AI providers (OpenAI, Claude, Gemini, open-weight models) based on cost, latency, token limits, and task complexity with fallback rules.",
+    category: "AI & LLMs"
+  },
+  {
+    term: "OWASP LLM Top 10 & Prompt Injection",
+    definition: "Industry standard cataloging critical risks to Large Language Model applications, including prompt injection, data leakage, and insecure output handling.",
+    category: "Cybersecurity"
+  },
+  {
+    term: "MITRE ATT&CK & MITRE ATLAS",
+    definition: "Knowledge bases of adversary tactics and techniques for enterprise networks (ATT&CK) and AI/ML systems (ATLAS).",
+    category: "Cybersecurity"
+  },
+  {
+    term: "NIST AI RMF",
+    definition: "The National Institute of Standards and Technology AI Risk Management Framework for governing, mapping, measuring, and managing AI risks.",
+    category: "AI & LLMs"
+  },
+  {
+    term: "MLOps",
+    definition: "Practices combining machine learning, DevOps, and data engineering to deploy, monitor, and maintain models in production.",
+    category: "Cloud & DevOps"
+  },
+  {
+    term: "SC-900 & AZ-900",
+    definition: "Microsoft foundational certifications for Security, Compliance, and Identity (SC-900) and Azure Cloud Services (AZ-900).",
+    category: "Cloud & DevOps"
   }
 ];
 
@@ -74,13 +94,13 @@ export default function GlossaryPage() {
 
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 tracking-tight mb-4">
-            Sky States Technical Glossary:{" "}
+            Skystates LLC Technical Glossary:{" "}
             <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-              Cloud, DevOps &amp; Cybersecurity Terms
+              AI, Cloud, DevOps &amp; Cybersecurity
             </span>
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Clear definitions of Cloud, DevOps, Cybersecurity and Azure terms, including CI/CD, SIEM, DP-900 and Infrastructure as Code.
+            Key technical terms used across Skystates LLC bootcamps, lab environments, and mock interviews.
           </p>
         </div>
 
