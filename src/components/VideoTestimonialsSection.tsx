@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { PlayCircle } from "lucide-react";
-import { slugify } from "@/lib/utils";
+import { slugify, stripMarkdown } from "@/lib/utils";
 
 export type TestimonialOrPodcastItem = {
   id: string;
@@ -90,11 +90,11 @@ export default function VideoTestimonialsSection({ items }: VideoTestimonialsSec
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-blue-400 font-geist">
             Featured Media & Podcasts
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight font-clash">
-            Sky States Reviews: Real Student Testimonials & Success Stories.
-          </h1>
+          <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight font-clash">
+            Skystates Reviews &amp; Alumni Podcasts
+          </h2>
           <p className="text-lg text-slate-300 font-geist">
-            See genuine Sky States reviews from real students on how our Data Science, Cybersecurity, and DevOps bootcamps changed their careers.
+            Hear directly from Skystates LLC learners on live classes, mentorship, Microsoft certifications, and job placement.
           </p>
         </div>
 
@@ -241,12 +241,15 @@ export default function VideoTestimonialsSection({ items }: VideoTestimonialsSec
                         </span>
                       </div>
 
-                      <h2 className="text-xl font-bold text-white leading-snug mb-3 group-hover:text-blue-400 transition-colors duration-200 line-clamp-2 font-clash">
+                      <h3 className="text-xl font-bold text-white leading-snug mb-3 group-hover:text-blue-400 transition-colors duration-200 line-clamp-2 font-clash">
                         {item.title}
-                      </h2>
+                      </h3>
 
                       <p className="text-slate-300 text-sm leading-relaxed mb-6 line-clamp-3 font-geist font-light">
-                        "{item.summary.length > 180 ? item.summary.substring(0, 180) + '...' : item.summary}"
+                        {(() => {
+                          const clean = stripMarkdown(item.summary);
+                          return `"${clean.length > 180 ? clean.substring(0, 180) + "..." : clean}"`;
+                        })()}
                       </p>
 
                       <div className="mt-auto pt-4 border-t border-white/5 flex items-center">

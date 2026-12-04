@@ -29,30 +29,10 @@ const TRUSTSCHOOL_LINKS: Record<string, string> = {
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Sky States LLC Reviews | Real Student Success & Ratings",
+  title: "Skystates LLC Reviews | Real Student Success & Testimonials",
   description:
-    "Sky States LLC Reviews: Explore student feedback, training programs, certifications, services, and career support offered by Sky States LLC.",
+    "Read verified Skystates LLC reviews, alumni podcasts, and student testimonials covering Data Science, AI, Cybersecurity, DevOps, and career outcomes.",
   alternates: { canonical: "https://skyreviews.us/" },
-  keywords: [
-    "Sky States Reviews",
-    "Sky Reviews",
-    "Sky Review",
-    "SkyReviews",
-    "SkyReview",
-    "Sky States Review",
-    "SkyStates Reviews",
-    "SkyStates Review",
-    "Review Sky States",
-    "Review SkyStates",
-    "Verified Sky States Reviews",
-    "Honest Sky States Reviews",
-    "Sky States Testimonials",
-    "Sky States Student Reviews",
-    "Sky States Alumni Reviews",
-    "Sky States Success Stories",
-    "Student Testimonials",
-    "Verified Student Reviews",
-  ],
 };
 
 export default async function Home() {
@@ -156,13 +136,6 @@ export default async function Home() {
     "sameAs": [
       "https://skyreviews.us"
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "bestRating": "5",
-      "worstRating": "1",
-      "reviewCount": totalReviews
-    },
     "location": [
       {
         "@type": "Place",
@@ -198,6 +171,27 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
       />
+
+      {/* Section 1: Top Hero Banner */}
+      <section className="pt-28 pb-12 px-4 bg-transparent">
+        <div className="container mx-auto max-w-5xl text-center space-y-6">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight">
+            Skystates LLC Reviews: Verified Student Testimonials &amp; Success Stories
+          </h1>
+          <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
+            Explore genuine Skystates reviews from graduates of Skystates LLC&apos;s live Data Science &amp; AI, Cybersecurity, DevOps, and Agentic AI programs. Watch alumni podcasts, read verified career-transition stories, and see real student outcomes.
+          </p>
+          <div className="flex flex-wrap justify-center gap-4 pt-2">
+            <Button asChild size="lg" className="bg-blue-600 text-white hover:bg-blue-500 font-semibold px-8 py-4 rounded-lg shadow-lg">
+              <Link href="/success-stories">Explore Success Stories</Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="bg-transparent border-2 border-white/20 text-white hover:bg-white/10 font-semibold px-8 py-4 rounded-lg">
+              <a href="https://skystates.us/" target="_blank" rel="noopener noreferrer">Visit Skystates.us</a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       <VideoTestimonialsSection items={combinedItems} />
 
 
@@ -208,16 +202,13 @@ export default async function Home() {
             {/* Left Content */}
             <div className="text-white space-y-8 animate-fade-in">
               <div className="space-y-4">
-                <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold">
-                  <span className="block text-white">Sky States LLC reviews are verified,</span>
-                  <span className="block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">
-                    with real student testimonials and success stories 
-                  </span>
+                <h2 className="text-3xl md:text-5xl font-bold text-white leading-tight">
+                  Verified Sky States Reviews &amp; Program Feedback
                 </h2>
               </div>
 
-              <p className="text-lg md:text-xl text-slate-300 max-w-lg leading-relaxed">
-                Read actual Sky States LLC reviews from real students to learn how our data science, cybersecurity, and devOps programs transformed aspiration into opportunity.
+              <p className="text-lg text-slate-300 max-w-xl leading-relaxed">
+                Every review on SkyReviews is published and managed by Skystates LLC to give prospective learners transparent insight into our 8-10 student cohorts, hands-on labs, and career support. Whether you are searching for Skystate reviews or Sky state reviews on Data Science, Cybersecurity, or Cloud, explore real graduate experiences below.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -226,10 +217,10 @@ export default async function Home() {
                   size="lg"
                   className="bg-blue-600 text-white hover:bg-blue-500 font-semibold px-8 py-4 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 border border-blue-500/20"
                 >
-                  <Link href="#featured-stories">Learn More</Link>
+                  <Link href="/reviews/sky-states">Read Full Review</Link>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="bg-transparent border-2 border-white/20 text-white hover:bg-white/10 font-semibold px-8 py-4 rounded-lg transition-all duration-300">
-                  <Link href="#featured-stories">Explore Stories</Link>
+                  <a href="https://skystates.us/" target="_blank" rel="noopener noreferrer">Visit Skystates.us</a>
                 </Button>
               </div>
             </div>
@@ -255,6 +246,16 @@ export default async function Home() {
       {/* Featured Stories Preview */}
       <FeaturedStoriesSection stories={featuredAlumniData} />
 
+      {/* Section 5: About Skystates LLC */}
+      <section className="py-16 px-4 bg-transparent border-t border-white/5">
+        <div className="container mx-auto max-w-4xl text-center space-y-6">
+          <h2 className="text-3xl md:text-4xl font-bold text-white">Why Learners Choose Skystates LLC</h2>
+          <p className="text-lg text-slate-300 leading-relaxed">
+            Founded in 2019 and headquartered in Everett, Washington (Seattle metro), Skystates LLC delivers live instructor-led training in batches of 8-10 students, lifetime recorded lecture access, and 1-on-1 career mentorship. Backed by Microsoft License Services and industry partners including DC Technology, Scube Technology, and Shefsolutions LLC, students graduate with production portfolios and verifiable credentials.
+          </p>
+        </div>
+      </section>
+
       {/* Call to Action */}
       <section className="py-20 px-4 bg-transparent border-t border-b border-white/5 relative overflow-hidden">
         {/* Background Elements */}
@@ -266,14 +267,14 @@ export default async function Home() {
 
         <div className="container mx-auto text-center relative z-10">
           <div className="max-w-4xl mx-auto space-y-8">
-            <h2 className="text-4xl md:text-5xl font-bold text-white">We&apos;re With You All the Way.</h2>
-            <p className="text-xl md:text-2xl text-slate-300 leading-relaxed font-light">Are You a Sky States Alumnus?<br />Share your career journey and inspire the next generation of tech professionals.</p>
+            <h2 className="text-4xl md:text-5xl font-bold text-white">Share Your Skystates LLC Experience</h2>
+            <p className="text-xl md:text-2xl text-slate-300 leading-relaxed font-light">Are you a Skystates LLC alumnus? Submit your story to help future learners evaluate Skystates reviews and career outcomes.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
               <Button asChild size="lg" className="bg-blue-600 text-white hover:bg-blue-500 font-semibold px-8 py-4 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 border border-blue-500/20">
                 <Link href="/submit">Share Your Story</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-transparent border-2 border-white/20 text-white hover:bg-white/10 font-semibold px-8 py-4 rounded-lg transition-all duration-300">
-                <Link href="/contact">Contact Us</Link>
+                <a href="https://skystates.us/" target="_blank" rel="noopener noreferrer">Visit Skystates.us</a>
               </Button>
             </div>
           </div>
