@@ -9,6 +9,26 @@ export const metadata: Metadata = {
   description:
     "Learn about Sky States, its technology training and career development programs, mentorship, student outcomes, alumni stories, and the mission behind SkyReviews.",
   alternates: { canonical: "https://skyreviews.us/about" },
+  keywords: [
+    "About Sky States",
+    "Sky States About Us",
+    "About SkyReviews",
+    "Sky States",
+    "SkyStates",
+    "Sky States Programs",
+    "Sky States Career Programs",
+    "Sky States Technology Training",
+    "Sky States Career Development",
+    "Sky States Student Reviews",
+    "Sky States Success Stories",
+    "Sky States Alumni Stories",
+    "Sky States Reviews",
+    "Sky States Review",
+    "Sky Reviews",
+    "SkyReviews",
+    "Sky States Outcomes",
+    "Sky States Career Outcomes",
+  ],
 };
 
 const values = [
@@ -55,7 +75,7 @@ export default function AboutPage() {
 
         <div className="container relative z-10 mx-auto px-4 text-center max-w-3xl space-y-6">
           <Badge className="bg-blue-500/10 text-blue-400 border-blue-500/20 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider">
-            About SkyStates
+            About Sky States
           </Badge>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.1]">
             About Sky States:{" "}

@@ -6,9 +6,6 @@ import OptOutForm from "./OptOutForm";
 export const metadata: Metadata = {
   title: "Admissions Communications Opt-Out | SkyReviews",
   description: "Request removal of your contact information from Sky States admissions and informational outreach cycles.",
-  alternates: {
-    canonical: "https://skyreviews.us/opt-out",
-  },
 };
 
 export default function OptOutPage() {

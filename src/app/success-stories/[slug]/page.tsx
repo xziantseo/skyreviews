@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import { successStories, StudentSuccessStory } from "@/data/success-stories-data";
 import SuccessStoryClient from "./SuccessStoryClient";
-import { truncateSeoText } from "@/lib/utils";
 
 import { prisma } from "@/lib/prisma";
 
@@ -61,15 +60,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const rawTitle = `${story.name} Sky States Review | ${story.currentCareerGoal}`;
-  const rawDesc = story.quickSummary;
-
   return {
-    title: truncateSeoText(rawTitle, 60),
-    description: truncateSeoText(rawDesc, 155),
-    alternates: {
-      canonical: `https://skyreviews.us/success-stories/${story.slug}`,
-    },
+    title: `${story.name} Sky States Review | Transition from ${story.previousCareer} to ${story.currentCareerGoal}`,
+    description: story.quickSummary,
     openGraph: {
       title: `${story.name} Student Success Story | SkyReviews`,
       description: story.quickSummary,

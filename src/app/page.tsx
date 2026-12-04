@@ -29,10 +29,30 @@ const TRUSTSCHOOL_LINKS: Record<string, string> = {
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Sky States Reviews, Podcasts & Student Stories | SkyReviews",
+  title: "Sky States LLC Reviews | Real Student Success & Ratings",
   description:
-    "Read real Sky States LLC student reviews, watch alumni podcasts, and explore verified career stories across Data Science, AI, Cybersecurity, and DevOps.",
+    "Sky States LLC Reviews: Explore student feedback, training programs, certifications, services, and career support offered by Sky States LLC.",
   alternates: { canonical: "https://skyreviews.us/" },
+  keywords: [
+    "Sky States Reviews",
+    "Sky Reviews",
+    "Sky Review",
+    "SkyReviews",
+    "SkyReview",
+    "Sky States Review",
+    "SkyStates Reviews",
+    "SkyStates Review",
+    "Review Sky States",
+    "Review SkyStates",
+    "Verified Sky States Reviews",
+    "Honest Sky States Reviews",
+    "Sky States Testimonials",
+    "Sky States Student Reviews",
+    "Sky States Alumni Reviews",
+    "Sky States Success Stories",
+    "Student Testimonials",
+    "Verified Student Reviews",
+  ],
 };
 
 export default async function Home() {
@@ -59,7 +79,8 @@ export default async function Home() {
 
   const getAlumniLinkedin = (name: string) => {
     const found = alumni.find(a => a.name.toLowerCase() === name.toLowerCase());
-    return found?.linkedinUrl || undefined;
+    if (found?.linkedinUrl) return found.linkedinUrl;
+    return `https://www.linkedin.com/search/results/all/?keywords=${encodeURIComponent(name + " Sky States")}`;
   };
 
   const featuredAlumniData = latestStories.map((story) => {
@@ -135,6 +156,13 @@ export default async function Home() {
     "sameAs": [
       "https://skyreviews.us"
     ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "bestRating": "5",
+      "worstRating": "1",
+      "reviewCount": totalReviews
+    },
     "location": [
       {
         "@type": "Place",
@@ -180,16 +208,16 @@ export default async function Home() {
             {/* Left Content */}
             <div className="text-white space-y-8 animate-fade-in">
               <div className="space-y-4">
-                <div className="text-4xl md:text-6xl lg:text-7xl font-bold">
-                  <span className="block text-white">Sky States LLC reviews are verified, </span>
+                <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold">
+                  <span className="block text-white">Sky States LLC reviews are verified,</span>
                   <span className="block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">
-                    with real student testimonials &amp; success stories 
+                    with real student testimonials and success stories 
                   </span>
-                </div>
+                </h2>
               </div>
 
               <p className="text-lg md:text-xl text-slate-300 max-w-lg leading-relaxed">
-                Read real Sky States student testimonials and discover how our programs unlock purpose, confidence, and life-changing opportunities.
+                Read actual Sky States LLC reviews from real students to learn how our data science, cybersecurity, and devOps programs transformed aspiration into opportunity.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">

@@ -5,9 +5,6 @@ import { TrendingUp } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Student Outcomes & Placement Statistics | SkyReviews",
   description: "Check verified job placement rates and median salary growth statistics for Sky States cohorts.",
-  alternates: {
-    canonical: "https://skyreviews.us/reviews/sky-states/student-outcomes",
-  },
 };
 
 export default function StudentOutcomesPage() {

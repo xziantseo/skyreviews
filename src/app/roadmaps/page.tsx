@@ -7,6 +7,26 @@ export const metadata: Metadata = {
   description:
     "Explore Sky States learning roadmaps for Data Science, DevOps, Cloud and Cybersecurity. Follow career paths, build practical skills, and explore Sky States student reviews on SkyReviews.",
   alternates: { canonical: "https://skyreviews.us/roadmaps" },
+  keywords: [
+    "Sky States Learning Roadmaps",
+    "Sky States Roadmaps",
+    "Sky States Career Roadmaps",
+    "Sky States Learning Path",
+    "Data Science Roadmap",
+    "Data Analyst Roadmap",
+    "DevOps Roadmap",
+    "Cybersecurity Roadmap",
+    "Cloud Engineer Roadmap",
+    "Sky States Data Science Roadmap",
+    "Sky States DevOps Roadmap",
+    "Sky States Cybersecurity Roadmap",
+    "Sky Reviews",
+    "SkyReviews",
+    "Sky States Review",
+    "Sky States Reviews",
+    "Sky States Student Reviews",
+    "Sky States Success Stories",
+  ],
 };
 
 const ROADMAPS = [

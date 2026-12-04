@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { PlayCircle } from "lucide-react";
-import { slugify, stripMarkdown } from "@/lib/utils";
+import { slugify } from "@/lib/utils";
 
 export type TestimonialOrPodcastItem = {
   id: string;
@@ -88,13 +88,13 @@ export default function VideoTestimonialsSection({ items }: VideoTestimonialsSec
       <div className="container mx-auto px-4 relative mb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
         <div className="max-w-2xl space-y-4">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-blue-400 font-geist">
-           Featured Media & Podcasts  
+            Featured Media & Podcasts
           </p>
           <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight font-clash">
-            Sky States Reviews: Real Student Testimonials & Success Stories
+            Sky States Reviews: Real Student Testimonials & Success Stories.
           </h1>
           <p className="text-lg text-slate-300 font-geist">
-           See genuine Sky States reviews from real students on how our Data Science, Cybersecurity, and DevOps bootcamps changed their careers.
+            See genuine Sky States reviews from real students on how our Data Science, Cybersecurity, and DevOps bootcamps changed their careers.
           </p>
         </div>
 
@@ -246,10 +246,7 @@ export default function VideoTestimonialsSection({ items }: VideoTestimonialsSec
                       </h2>
 
                       <p className="text-slate-300 text-sm leading-relaxed mb-6 line-clamp-3 font-geist font-light">
-                        {(() => {
-                          const clean = stripMarkdown(item.summary);
-                          return `"${clean.length > 180 ? clean.substring(0, 180) + "..." : clean}"`;
-                        })()}
+                        "{item.summary.length > 180 ? item.summary.substring(0, 180) + '...' : item.summary}"
                       </p>
 
                       <div className="mt-auto pt-4 border-t border-white/5 flex items-center">

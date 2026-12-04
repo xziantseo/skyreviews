@@ -5,9 +5,6 @@ import { Info, HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Program Tuition & Pricing | SkyReviews",
   description: "Transparent breakdown of Sky States training fees, installment options, and refund windows.",
-  alternates: {
-    canonical: "https://skyreviews.us/reviews/sky-states/pricing",
-  },
 };
 
 export default function PricingPage() {

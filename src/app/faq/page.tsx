@@ -10,6 +10,25 @@ export const metadata: Metadata = {
   description:
     "Get answers to common Sky States questions about program costs, refunds, certifications, job placement, training, legitimacy, student experiences, and Sky States reviews.",
   alternates: { canonical: "https://skyreviews.us/faq" },
+  keywords: [
+    "Sky States FAQ",
+    "Sky States Frequently Asked Questions",
+    "Sky States Questions",
+    "Sky States Program FAQ",
+    "Sky States Pricing",
+    "Sky States Program Cost",
+    "Sky States Refund Policy",
+    "Sky States Certification",
+    "Sky States Job Placement",
+    "Sky States Training Program",
+    "Sky States Legitimacy",
+    "Sky States Student Experience",
+    "Sky States Student Reviews",
+    "Sky States Reviews",
+    "Sky States Review",
+    "Sky Reviews",
+    "SkyReviews",
+  ],
 };
 
 type FAQItem = {

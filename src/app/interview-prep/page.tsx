@@ -7,6 +7,26 @@ export const metadata: Metadata = {
   description:
     "Prepare for technical interviews with Sky States interview questions and answers covering Data Science, DevOps, Cloud and Cybersecurity, plus real Sky States student experiences on SkyReviews.",
   alternates: { canonical: "https://skyreviews.us/interview-prep" },
+  keywords: [
+    "Sky States Interview Preparation",
+    "Sky States Interview Prep",
+    "Sky States Interview Questions",
+    "Sky States Technical Interview",
+    "Data Science Interview Questions",
+    "Data Analytics Interview Questions",
+    "DevOps Interview Questions",
+    "Cloud Interview Questions",
+    "Cybersecurity Interview Questions",
+    "SOC Analyst Interview Questions",
+    "Technical Interview Preparation",
+    "Mock Technical Interview",
+    "Sky States Student Reviews",
+    "Sky States Success Stories",
+    "Sky States Reviews",
+    "Sky States Review",
+    "Sky Reviews",
+    "SkyReviews",
+  ],
 };
 
 const QUESTIONS = [

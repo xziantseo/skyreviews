@@ -5,9 +5,6 @@ import { HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Admissions FAQs | SkyReviews",
   description: "Find answers regarding eligibility requirements, screening calls, and batch registrations.",
-  alternates: {
-    canonical: "https://skyreviews.us/faq/admissions",
-  },
 };
 
 export default function AdmissionsFAQsPage() {

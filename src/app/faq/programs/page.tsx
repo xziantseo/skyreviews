@@ -5,9 +5,6 @@ import { HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Course Programs FAQs | SkyReviews",
   description: "Find answers to course-specific questions regarding tools, syllabuses, and weekend scheduling.",
-  alternates: {
-    canonical: "https://skyreviews.us/faq/programs",
-  },
 };
 
 export default function ProgramFAQsPage() {

@@ -10,6 +10,26 @@ export const metadata: Metadata = {
   description:
     "Contact SkyReviews with questions about Sky States, alumni stories, partnerships, programs, or general inquiries. Our team typically responds within 1–2 business days.",
   alternates: { canonical: "https://skyreviews.us/contact" },
+  keywords: [
+    "Sky States Contact",
+    "Contact Sky States",
+    "Sky States Contact Us",
+    "SkyReviews Contact",
+    "Contact SkyReviews",
+    "Sky States Support",
+    "Sky States Customer Support",
+    "Sky States Alumni Support",
+    "Sky States Partnership Contact",
+    "Sky States General Inquiry",
+    "Sky States Program Questions",
+    "Sky States Support Team",
+    "Sky States Contact Information",
+    "Sky States Student Reviews",
+    "Sky States Reviews",
+    "Sky States Review",
+    "Sky Reviews",
+    "SkyReviews",
+  ],
 };
 
 const faqs = [

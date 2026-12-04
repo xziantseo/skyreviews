@@ -8,6 +8,29 @@ export const metadata: Metadata = {
   description:
     "Explore Sky States outcomes, placement results, salary growth, graduate success stories, and career results across Data Science, AI, Cybersecurity, and DevOps on SkyReviews.",
   alternates: { canonical: "https://skyreviews.us/outcomes" },
+  keywords: [
+    "Sky States Outcomes",
+    "Sky States Placement Outcomes",
+    "Sky States Career Outcomes",
+    "Sky States Placement Results",
+    "Sky States Placement Rate",
+    "Sky States Salary Outcomes",
+    "Sky States Career Growth",
+    "Sky States Graduate Success",
+    "Sky States Job Placement",
+    "Sky States Student Outcomes",
+    "Sky States Employment Outcomes",
+    "Sky States Data Science Outcomes",
+    "Sky States AI Outcomes",
+    "Sky States Cybersecurity Outcomes",
+    "Sky States DevOps Outcomes",
+    "Sky Reviews",
+    "SkyReviews",
+    "Sky States Review",
+    "Sky States Reviews",
+    "Sky States Student Reviews",
+    "Sky States Success Stories",
+  ],
 };
 
 const COHORT_DATA = [
@@ -216,7 +239,7 @@ const caseStudies = [
     timeToJob: "Graduated and secured role immediately (May 20, 2025)",
     quote: "Sky States helped me bridge the gap between legal frameworks and technical security controls.",
     verifiedBy: ["Placement Verification"],
-    slug: ""
+    slug: "from-retail-burnout-to-data-science-confidence"
   },
   {
     name: "Daniel Brooks",
@@ -231,7 +254,7 @@ const caseStudies = [
     timeToJob: "Graduated and secured role immediately (July 10, 2025)",
     quote: "The tactical analysis mindset is the same; Sky States just gave me the digital tools to execute it.",
     verifiedBy: ["Background Check"],
-    slug: ""
+    slug: "military-veteran-transition-cybersecurity"
   },
   {
     name: "Priya Nair",
@@ -246,7 +269,7 @@ const caseStudies = [
     timeToJob: "Graduated and secured role immediately (March 22, 2025)",
     quote: "The structured career roadmap and mock interviews helped me stand out as an international candidate.",
     verifiedBy: ["LinkedIn Verified"],
-    slug: ""
+    slug: "international-student-devops-journey"
   },
   {
     name: "Jason Miller",
@@ -261,7 +284,7 @@ const caseStudies = [
     timeToJob: "Graduated and secured role immediately (December 15, 2024)",
     quote: "Transitioning from theoretical research to building production data pipelines was incredibly rewarding.",
     verifiedBy: ["Enrollment Record"],
-    slug: ""
+    slug: "rebuilding-career-after-layoff"
   },
   {
     name: "Amanda Lewis",
@@ -505,14 +528,7 @@ export default function OutcomesDashboard() {
                     ))}
                   </div>
                   {study.slug && (
-                    <Link
-                      href={
-                        study.slug === "shamim-kazi-data-science-career-transition"
-                          ? `/success-stories/${study.slug}`
-                          : `/stories/${study.slug}`
-                      }
-                      className="text-blue-600 hover:underline font-semibold flex items-center gap-0.5"
-                    >
+                    <Link href={`/stories/${study.slug}`} className="text-blue-600 hover:underline font-semibold flex items-center gap-0.5">
                       Read Story →
                     </Link>
                   )}

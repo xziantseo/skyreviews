@@ -5,9 +5,6 @@ import { BadgeCheck, ShieldAlert } from "lucide-react";
 export const metadata: Metadata = {
   title: "Alumni Reviews & Testimonials | SkyReviews",
   description: "Browse verified student outcomes, program reviews, and career reports.",
-  alternates: {
-    canonical: "https://skyreviews.us/student-reviews",
-  },
 };
 
 const reviewsList = [

@@ -6,9 +6,6 @@ import SchemaMarkup from "@/components/SchemaMarkup";
 export const metadata: Metadata = {
   title: "Sky States Fact-Check & Common Misconceptions | SkyReviews",
   description: "Get verified, fact-checked data responding to common misconceptions and complaints about Sky States pricing, refunds, and support.",
-  alternates: {
-    canonical: "https://skyreviews.us/reviews/sky-states/fact-check",
-  },
 };
 
 const FACT_CHECK_ITEMS = [

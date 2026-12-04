@@ -5,9 +5,6 @@ import { HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Career & Placement FAQs | SkyReviews",
   description: "Find answers regarding career coaching modules, mock interviews, and referral support.",
-  alternates: {
-    canonical: "https://skyreviews.us/faq/careers",
-  },
 };
 
 export default function CareerFAQsPage() {

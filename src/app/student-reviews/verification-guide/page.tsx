@@ -5,9 +5,6 @@ import { BadgeCheck, Info } from "lucide-react";
 export const metadata: Metadata = {
   title: "Student Review Verification Status Guide | SkyReviews",
   description: "Learn about the student validation badges and audit checklist utilized by our editors.",
-  alternates: {
-    canonical: "https://skyreviews.us/student-reviews/verification-guide",
-  },
 };
 
 export default function VerificationGuidePage() {

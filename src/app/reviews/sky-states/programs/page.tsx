@@ -5,9 +5,6 @@ import { BookOpen } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Program Curriculums & Paths | SkyReviews",
   description: "View syllabus details, technologies covered, and prerequisites for Sky States training paths.",
-  alternates: {
-    canonical: "https://skyreviews.us/reviews/sky-states/programs",
-  },
 };
 
 const programsList = [

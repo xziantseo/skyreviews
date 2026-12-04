@@ -3,9 +3,6 @@ import Link from "next/link";
 export const metadata = {
   title: "Terms & Conditions - SkyReviews",
   description: "Terms of use for SkyReviews, including user content and community guidelines.",
-  alternates: {
-    canonical: "https://skyreviews.us/terms-and-conditions",
-  },
 };
 
 export default function TermsPage() {

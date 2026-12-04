@@ -4,14 +4,7 @@ import { Users } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Our Editorial Team | SkyReviews",
-  description: "Meet the editorial and content team behind SkyReviews.us, managed by Sky States LLC.",
-  robots: {
-    index: false,
-    follow: true,
-  },
-  alternates: {
-    canonical: "https://skyreviews.us/team",
-  },
+  description: "Meet the independent writers, editors, and technical reviewers of SkyReviews.us.",
 };
 
 export default function EditorialTeamPage() {

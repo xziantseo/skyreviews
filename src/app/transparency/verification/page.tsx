@@ -6,9 +6,6 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "Student Verification Process | SkyReviews",
   description: "Learn how we verify student reviews and assign verification trust badges.",
-  alternates: {
-    canonical: "https://skyreviews.us/transparency/verification",
-  },
 };
 
 const tiers = [

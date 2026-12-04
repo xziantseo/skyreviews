@@ -7,6 +7,26 @@ export const metadata: Metadata = {
   description:
     "Explore the Sky States technical glossary for clear definitions of Cloud, DevOps, Cybersecurity and Azure terms, including CI/CD, SIEM, DP-900 and Infrastructure as Code.",
   alternates: { canonical: "https://skyreviews.us/glossary" },
+  keywords: [
+    "Sky States Technical Glossary",
+    "Sky States Glossary",
+    "Cloud Computing Glossary",
+    "DevOps Glossary",
+    "Cybersecurity Glossary",
+    "Cloud Terms",
+    "DevOps Terms",
+    "Cybersecurity Terms",
+    "Azure Terms",
+    "Microsoft Azure Glossary",
+    "CI/CD Definition",
+    "SIEM Definition",
+    "Infrastructure as Code",
+    "Sky Reviews",
+    "SkyReviews",
+    "Sky States Reviews",
+    "Sky States Student Reviews",
+    "Sky States Success Stories",
+  ],
 };
 
 const GLOSSARY_TERMS = [

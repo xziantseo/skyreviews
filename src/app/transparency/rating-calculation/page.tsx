@@ -6,9 +6,6 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "Rating Calculation | SkyReviews",
   description: "Learn how we calculate star ratings and editorial scores for ed-tech programs.",
-  alternates: {
-    canonical: "https://skyreviews.us/transparency/rating-calculation",
-  },
 };
 
 const scores = [

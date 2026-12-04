@@ -5,9 +5,6 @@ import { FileText } from "lucide-react";
 export const metadata: Metadata = {
   title: "Ed-Tech Industry Reports | SkyReviews",
   description: "Examine upskilling enrollment trends, completion rates, and market forecasts.",
-  alternates: {
-    canonical: "https://skyreviews.us/research/industry-reports",
-  },
 };
 
 const reports = [

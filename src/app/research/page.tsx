@@ -5,9 +5,6 @@ import { BookOpen } from "lucide-react";
 export const metadata: Metadata = {
   title: "Industry Research & Ed-Tech Studies | SkyReviews",
   description: "Browse data-backed analyses, hiring trends, and program comparisons in the upskilling market.",
-  alternates: {
-    canonical: "https://skyreviews.us/research",
-  },
 };
 
 const researchLinks = [

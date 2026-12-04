@@ -5,9 +5,6 @@ import { Handshake } from "lucide-react";
 export const metadata: Metadata = {
   title: "Employer Partners & Talent Pipelines | SkyReviews",
   description: "View community collaborators, companies, and agencies hiring tech graduates.",
-  alternates: {
-    canonical: "https://skyreviews.us/outcomes/employer-partners",
-  },
 };
 
 export default function EmployerPartnersPage() {

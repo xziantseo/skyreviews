@@ -5,9 +5,6 @@ import { GitCompare, CheckCircle, XCircle, ArrowLeft, Star } from "lucide-react"
 export const metadata: Metadata = {
   title: "Sky States vs Competitors Comparison Matrix | SkyReviews",
   description: "Objective comparison matrix comparing Sky States pricing, formats, live hours, and refund terms with competitors.",
-  alternates: {
-    canonical: "https://skyreviews.us/reviews/sky-states/vs-competitors",
-  },
 };
 
 const comparisonData = [

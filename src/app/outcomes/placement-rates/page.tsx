@@ -5,9 +5,6 @@ import { BarChart3 } from "lucide-react";
 export const metadata: Metadata = {
   title: "Job Placement Rates by Cohort | SkyReviews",
   description: "Detailed breakdown of career placement statistics by training path at 6 months.",
-  alternates: {
-    canonical: "https://skyreviews.us/outcomes/placement-rates",
-  },
 };
 
 export default function PlacementRatesPage() {

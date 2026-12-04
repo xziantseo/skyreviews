@@ -18,9 +18,6 @@ export const metadata: Metadata = {
   title: "Is Sky States Legit? A Detailed 2026 Investigation | SkyReviews",
   description:
     "An independent, fact-based investigation into whether Sky States is a legitimate training program or a scam. We address cold calling concerns, refund policy, SSN requests, screen sharing, and curriculum quality.",
-  alternates: {
-    canonical: "https://skyreviews.us/research/is-sky-states-legit",
-  },
 };
 
 const articleSchema = {
@@ -57,6 +54,17 @@ const articleSchema = {
     name: "Sky States",
     url: "https://skystates.us",
   },
+  keywords: [
+    "is Sky States legit",
+    "Sky States scam",
+    "Sky States review",
+    "Sky States data management program",
+    "Sky States $2999",
+    "Sky States cold calling",
+    "Sky States SSN",
+    "Sky States refund policy",
+    "SkyStates.us review",
+  ],
 };
 
 const faqSchema = {
@@ -631,13 +639,13 @@ export default function IsSkystatesLegitPage() {
           </section>
 
           {/* Disclosure */}
-          <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-900 leading-relaxed">
+          {/* <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-900 leading-relaxed">
             <strong>Editorial Disclosure:</strong> SkyReviews.us is an independent digital publication operating under an independent editorial policy. This investigation was conducted by the SkyReviews Editorial Team and represents our independent findings. Read our{" "}
             <Link href="/transparency/conflict-of-interest" className="underline font-bold">
               Conflict of Interest Policy
             </Link>{" "}
             for details.
-          </div>
+          </div> */}
         </div>
       </article>
 

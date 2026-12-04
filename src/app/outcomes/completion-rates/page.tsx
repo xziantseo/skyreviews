@@ -5,9 +5,6 @@ import { CheckCircle2 } from "lucide-react";
 export const metadata: Metadata = {
   title: "Program Graduation & Completion Rates | SkyReviews",
   description: "Explore typical cohort completion metrics and dropout stats for Sky States courses.",
-  alternates: {
-    canonical: "https://skyreviews.us/outcomes/completion-rates",
-  },
 };
 
 export default function CompletionRatesPage() {

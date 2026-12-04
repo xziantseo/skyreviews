@@ -13,6 +13,26 @@ export const metadata: Metadata = {
   description:
     "Explore Sky States certifications, Microsoft Azure credentials, DP-900 and AZ-900 preparation, certified graduate stories, and practical certification guides on SkyReviews.",
   alternates: { canonical: "https://skyreviews.us/certifications" },
+  keywords: [
+    "Sky States Certifications",
+    "Sky States Certification",
+    "Sky States Microsoft Certifications",
+    "Sky States Certified Graduates",
+    "Microsoft Certifications",
+    "Microsoft Azure Certifications",
+    "DP-900 Certification",
+    "AZ-900 Certification",
+    "Azure Data Fundamentals",
+    "Microsoft Azure Fundamentals",
+    "Sky States Certification Guide",
+    "Sky States Certification Preparation",
+    "Sky States Student Reviews",
+    "Sky States Success Stories",
+    "Sky States Reviews",
+    "Sky States Review",
+    "Sky Reviews",
+    "SkyReviews",
+  ],
 };
 
 const CERTIFICATIONS_GUIDE = [

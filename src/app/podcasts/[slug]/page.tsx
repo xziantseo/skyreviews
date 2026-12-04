@@ -16,7 +16,7 @@ import {
   ChevronRight,
   BookOpen
 } from "lucide-react";
-import { slugify, truncateSeoText } from "@/lib/utils";
+import { slugify } from "@/lib/utils";
 import { podcastsRichData, PodcastRichData } from "@/data/podcasts-rich-data";
 import {
   PodcastHero,
@@ -186,8 +186,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {};
   }
 
-  const title = truncateSeoText(`${podcast.title} | SkyReviews`, 60);
-  const description = truncateSeoText(podcast.description, 155);
+  const title = `${podcast.title} | Sky Reviews`;
+  const description = podcast.description.length > 155 
+    ? `${podcast.description.slice(0, 155)}...` 
+    : podcast.description;
 
   return {
     title,
@@ -244,10 +246,6 @@ export default async function PodcastDetailPage({ params }: Props) {
   });
 
   const embedUrl = getYoutubeEmbedUrl(podcast.youtubeUrl);
-  const ytIdMatch = embedUrl?.match(/\/embed\/([^?&/]+)/);
-  const ytThumbnailUrl = ytIdMatch
-    ? `https://i.ytimg.com/vi/${ytIdMatch[1]}/hqdefault.jpg`
-    : undefined;
   const richData = getOrGenerateRichData(podcast, slug);
 
   // Schema.org structured data modeling: PodcastEpisode, VideoObject, FAQPage, BreadcrumbList
@@ -297,7 +295,7 @@ export default async function PodcastDetailPage({ params }: Props) {
         "@type": "VideoObject",
         "name": podcast.title,
         "description": podcast.description,
-        "thumbnailUrl": podcast.thumbnailUrl || ytThumbnailUrl || "https://skyreviews.us/logo.png",
+        "thumbnailUrl": podcast.thumbnailUrl || "https://skyreviews.us/default-podcast-thumbnail.jpg",
         "uploadDate": podcast.createdAt.toISOString(),
         "embedUrl": embedUrl || podcast.youtubeUrl,
       }
@@ -346,7 +344,7 @@ export default async function PodcastDetailPage({ params }: Props) {
         </Link>
 
         {/* --- HERO SECTION --- */}
-        <PodcastHero data={richData} title={podcast.title} />
+        <PodcastHero data={richData} />
 
         {/* Main Grid */}
         <div className="space-y-12">

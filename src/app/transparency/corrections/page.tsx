@@ -6,9 +6,6 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "Corrections Policy & Archive | SkyReviews",
   description: "How SkyReviews.us handles, corrects, and logs factual errors on our review pages.",
-  alternates: {
-    canonical: "https://skyreviews.us/transparency/corrections",
-  },
 };
 
 const correctionsArchive = [

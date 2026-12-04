@@ -5,9 +5,6 @@ import { BadgeCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "DevOps Program Student Reviews | SkyReviews",
   description: "Read verified student reviews and outcome ratings for the Sky States DevOps & Cloud Systems program.",
-  alternates: {
-    canonical: "https://skyreviews.us/student-reviews/devops",
-  },
 };
 
 export default function DevOpsReviewsPage() {

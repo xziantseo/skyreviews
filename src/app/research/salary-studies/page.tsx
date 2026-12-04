@@ -5,9 +5,6 @@ import { TrendingUp } from "lucide-react";
 export const metadata: Metadata = {
   title: " upsell & Salary Studies | Tech Compensation Reports | SkyReviews",
   description: "Examine entry-level and experienced upskilling salary transitions and growth statistics.",
-  alternates: {
-    canonical: "https://skyreviews.us/research/salary-studies",
-  },
 };
 
 const studies = [

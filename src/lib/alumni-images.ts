@@ -22,22 +22,6 @@ export const heroAlumniImages = [
   alumniImageMap["Rachel Green"],
 ];
 
-export const alumniAltTextMap: Record<string, string> = {
-  "/Ahmed%20hassan.jpg": "Ahmed Hassan, Sky States DevOps Graduate",
-  "/Andrew%20Collins.jpg": "Andrew Collins, Sky States Cybersecurity Graduate",
-  "/Amanda%20Lewis.jpg": "Amanda Lewis, Sky States Data Science Graduate",
-  "/Kevin%20Ramirez.jpg": "Kevin Ramirez, Sky States DevOps Graduate",
-  "/rebecca.jpg": "Rebecca Allen, Sky States Data Analytics Graduate",
-  "/Sophia%20Turner.jpg": "Sophia Turner, Sky States Data Science Graduate",
-  "/Jennifer%20Morales.jpg": "Jennifer Morales, Sky States Cybersecurity Graduate",
-  "/Emily%20Parker.jpeg": "Emily Parker, Sky States Data Science Graduate",
-  "/Rachel%20green.jpg": "Rachel Green, Sky States DevOps Graduate",
-};
-
-export function getAlumniAltText(src: string) {
-  return alumniAltTextMap[src] || "Sky States LLC Alumni Graduate";
-}
-
 export function getAlumniImageUrl(name: string, fallbackUrl?: string | null) {
   return fallbackUrl || alumniImageMap[name] || "";
 }

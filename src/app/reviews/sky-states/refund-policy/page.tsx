@@ -5,9 +5,6 @@ import { ShieldAlert, AlertCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sky States Refund & Cancellation Policy | SkyReviews",
   description: "Official refund terms and plain-English breakdown of Sky States refund windows.",
-  alternates: {
-    canonical: "https://skyreviews.us/reviews/sky-states/refund-policy",
-  },
 };
 
 export default function RefundPolicyPage() {
